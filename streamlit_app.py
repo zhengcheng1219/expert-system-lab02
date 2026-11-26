@@ -1,4 +1,4 @@
-import steamlit as st
+import streamlit as st
 
 st.title("Expert Ststem - Main")
 if st.button("Greet"):
